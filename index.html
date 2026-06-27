@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pro Integrate ATS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section id="login-screen" class="login-screen">
+    <div class="login-card">
+      <img src="assets/pro-integrate-logo.png" alt="Pro Integrate Logo" class="login-logo" />
+      <h1>Applicant Tracking System</h1>
+      <p class="muted">Recruiter • Recruitment Manager • Sales & Operations • Admin</p>
+      <form id="login-form" class="stack">
+        <label>Email
+          <input id="login-email" type="email" placeholder="admin@prointegrate.net" required />
+        </label>
+        <label>Password
+          <input id="login-password" type="password" placeholder="admin123" required />
+        </label>
+        <button class="primary" type="submit">Log in</button>
+      </form>
+      <div class="demo-box">
+        <strong>Demo accounts</strong>
+        <button class="linklike" data-demo="admin@prointegrate.net|admin123">Admin</button>
+        <button class="linklike" data-demo="manager@prointegrate.net|manager123">Recruitment Manager</button>
+        <button class="linklike" data-demo="salesops@prointegrate.net|sales123">Sales & Operations</button>
+        <button class="linklike" data-demo="recruiter@prointegrate.net|recruiter123">Recruiter</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="app-shell" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="assets/pro-integrate-logo.png" alt="Pro Integrate Logo" />
+        <div>
+          <strong>Pro Integrate</strong>
+          <span>ATS v1</span>
+        </div>
+      </div>
+      <nav id="nav"></nav>
+      <div class="sidebar-footer">
+        <div id="current-user"></div>
+        <button id="logout-btn" class="ghost full">Logout</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div id="toast" class="toast hidden"></div>
+      <div id="view"></div>
+    </main>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
